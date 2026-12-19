@@ -1,0 +1,9 @@
+{
+  "appId": "com.brahimtobika.qisasanbyaa",
+  "appName": "9isas l'Anbyaa",
+  "webDir": "www",
+  "backgroundColor": "#06392f",
+  "android": {
+    "allowMixedContent": false
+  }
+}
