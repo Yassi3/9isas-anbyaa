@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="9isas l'Anbyaa logo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0e5a4c"/>
+      <stop offset="0.55" stop-color="#0a443b"/>
+      <stop offset="1" stop-color="#062e29"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f0d48a"/>
+      <stop offset="0.55" stop-color="#c79a3b"/>
+      <stop offset="1" stop-color="#9a7424"/>
+    </linearGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffaf0"/>
+      <stop offset="1" stop-color="#f3e6c8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Deep teal tile -->
+  <rect x="8" y="8" width="496" height="496" rx="112" fill="url(#bg)"/>
+  <rect x="8" y="8" width="496" height="496" rx="112" fill="none" stroke="#c79a3b" stroke-opacity="0.55" stroke-width="4"/>
+
+  <!-- Subtle geometric lattice -->
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.07" stroke-width="3">
+    <circle cx="256" cy="256" r="196"/>
+    <circle cx="256" cy="256" r="148"/>
+    <path d="M256 60 L412 256 L256 452 L100 256 Z"/>
+    <path d="M116 116 L396 396 M396 116 L116 396"/>
+  </g>
+
+  <!-- Mihrab arch -->
+  <path d="M128 452 V232 C128 164 186 128 256 52 C326 128 384 164 384 232 V452"
+        fill="#ffffff" fill-opacity="0.045" stroke="url(#gold)" stroke-width="11" stroke-linecap="round"/>
+  <path d="M152 452 V238 C152 182 198 150 256 88 C314 150 360 182 360 238 V452"
+        fill="none" stroke="#e7cf9a" stroke-opacity="0.5" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Eight-point star of light -->
+  <g transform="translate(256 178)">
+    <path d="M0 -52 L13 -19 L46 -33 L24 -6 L52 0 L24 7 L46 34 L13 20 L0 54 L-13 20 L-46 34 L-24 7 L-52 0 L-24 -6 L-46 -33 L-13 -19 Z"
+          fill="url(#gold)"/>
+    <circle r="13" fill="#0a443b"/>
+    <circle r="6.5" fill="#f7efdb"/>
+  </g>
+
+  <!-- Light rays rising from the book -->
+  <g stroke="#e7cf9a" stroke-width="7" stroke-linecap="round" stroke-opacity="0.9">
+    <path d="M256 238 V272"/>
+    <path d="M196 252 L214 282"/>
+    <path d="M316 252 L298 282"/>
+  </g>
+
+  <!-- Open book -->
+  <path d="M256 326 C214 298 162 292 112 308 V416 C162 400 214 406 256 434 Z"
+        fill="url(#page)" stroke="url(#gold)" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M256 326 C298 298 350 292 400 308 V416 C350 400 298 406 256 434 Z"
+        fill="url(#page)" stroke="url(#gold)" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M256 326 V434" stroke="#c79a3b" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- Story lines on the pages -->
+  <g fill="none" stroke="#0e5a4c" stroke-opacity="0.55" stroke-width="8" stroke-linecap="round">
+    <path d="M142 338 C176 328 206 330 232 344"/>
+    <path d="M142 368 C176 358 206 360 232 374"/>
+    <path d="M142 398 C172 389 200 390 226 402"/>
+    <path d="M370 338 C336 328 306 330 280 344"/>
+    <path d="M370 368 C336 358 306 360 280 374"/>
+    <path d="M370 398 C340 389 312 390 286 402"/>
+  </g>
+</svg>
