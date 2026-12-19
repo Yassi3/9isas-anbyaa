@@ -20,8 +20,6 @@ jobs:
           node-version: '20'
           cache: npm
           cache-dependency-path: app/package-lock.json
-      - uses: android-actions/setup-android@v3
-      - run: sdkmanager "platforms;android-34" "build-tools;34.0.0"
       - working-directory: app
         run: npm install
       - working-directory: app
