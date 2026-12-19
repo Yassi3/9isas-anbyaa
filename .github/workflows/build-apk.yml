@@ -14,7 +14,7 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-          cache: gradle
+          cache:         run: bash gradlew assembleDebug --stacktrace
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
