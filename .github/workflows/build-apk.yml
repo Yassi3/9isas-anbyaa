@@ -27,7 +27,7 @@ jobs:
       - working-directory: app
         run: npx cap sync android
       - working-directory: app/android
-       run: gradle assembleDebug --stacktrace
+        run: gradle assembleDebug --stacktrace
       - uses: actions/upload-artifact@v4
         with:
           name: 9isas-anbyaa-apk
