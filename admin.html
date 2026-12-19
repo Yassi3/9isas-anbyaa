@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ary" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Law7at l'admin — 9isas l'Anbyaa</title>
+  <meta name="theme-color" content="#08332d">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="logo.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="admin-page">
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" data-i18n-aria="brandAria" aria-label="9isas l'Anbyaa — rja3 l site">
+        <img class="brand-logo" src="logo.svg" alt="" width="44" height="44">
+        <span class="brand-text">9isas l'Anbyaa<small data-i18n="brandSub">Law7at l'admin</small></span>
+      </a>
+      <div class="lang-switch admin-lang-switch" role="group" aria-label="Logha / اللغة / Langue">
+        <button type="button" class="lang-btn admin-lang-btn" data-lang="darija" aria-pressed="true">Darija</button>
+        <button type="button" class="lang-btn admin-lang-btn" data-lang="arabe" aria-pressed="false" lang="ar">العربية</button>
+        <button type="button" class="lang-btn admin-lang-btn" data-lang="francais" aria-pressed="false" lang="fr">Français</button>
+      </div>
+      <nav class="main-nav" aria-label="Navigation">
+        <a href="index.html" data-i18n="navSite">Chouf site</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="admin-main wrap">
+    <div id="setup-notice" class="notice notice-setup" role="alert" hidden>
+      <strong data-i18n="setupTitle">L'installation mazal ma kamlat.</strong>
+      <p data-i18n-html="setupText"></p>
+    </div>
+
+    <!-- Login: Arc Lamp scene (lamp.js). Login ids/logic unchanged. -->
+    <div class="lamp-scene" id="lamp-scene">
+      <div class="lamp-col">
+        <div class="lamp">
+          <svg class="lamp-arc" viewBox="0 0 420 520" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="lamp-steel" x1="0" x2="1">
+                <stop offset="0" stop-color="#5f7a6e"></stop>
+                <stop offset=".5" stop-color="#e8e2cf"></stop>
+                <stop offset="1" stop-color="#5f7a6e"></stop>
+              </linearGradient>
+              <linearGradient id="lamp-shade-grad" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0" stop-color="#0e6e57"></stop>
+                <stop offset="1" stop-color="#06392f"></stop>
+              </linearGradient>
+            </defs>
+            <path d="M60 500 C40 260 120 70 330 60" fill="none" stroke="url(#lamp-steel)"
+                  stroke-width="7" stroke-linecap="round"></path>
+            <ellipse cx="60" cy="505" rx="52" ry="12" fill="#03211b"></ellipse>
+            <ellipse cx="60" cy="500" rx="52" ry="12" fill="url(#lamp-steel)"></ellipse>
+            <ellipse cx="60" cy="498" rx="34" ry="7" fill="#c9a24b" opacity=".55"></ellipse>
+          </svg>
+          <div class="lamp-head">
+            <svg viewBox="0 0 120 70" aria-hidden="true" focusable="false">
+              <path d="M60 4 C26 6 10 32 6 62 L114 62 C110 32 94 6 60 4Z" fill="url(#lamp-shade-grad)"></path>
+              <path d="M60 4 C40 6 26 24 20 62 L40 62 C42 30 50 10 60 4Z" fill="#fff" opacity=".28"></path>
+              <rect x="4" y="58" width="112" height="7" rx="3.5" fill="#c9a24b"></rect>
+            </svg>
+            <div class="lamp-glow" aria-hidden="true"></div>
+            <button type="button" class="lamp-chain" id="lamp-chain" aria-pressed="false"
+                    data-i18n-aria="lampChainAria" aria-label="Ch3el wla tfi ddaw dyal lmisbah">
+              <span class="lamp-pull" aria-hidden="true"></span>
+            </button>
+          </div>
+        </div>
+        <p class="lamp-hint" id="lamp-hint" data-i18n="lampHint">Wrak 3la ssilsila 💡</p>
+      </div>
+      <div class="lamp-beam" aria-hidden="true"></div>
+
+      <section id="login-section" class="admin-card login-card" aria-labelledby="login-title" inert>
+        <img class="login-logo" src="logo.svg" alt="" width="72" height="72">
+        <h2 id="login-title" data-i18n="loginTitle">Dkhol l law7at l'admin</h2>
+        <p class="login-sub" data-i18n="loginSub">Had law7a khassa ghir b moul site.</p>
+        <form id="login-form" novalidate>
+          <div class="field">
+            <label for="login-email" data-i18n="loginEmail">Email</label>
+            <input id="login-email" type="email" autocomplete="username" required
+                   data-i18n-placeholder="loginEmailPh" placeholder="email-dyalek@example.com">
+          </div>
+          <div class="field">
+            <label for="login-password" data-i18n="loginPassword">Mot de passe</label>
+            <input id="login-password" type="password" autocomplete="current-password" required>
+          </div>
+          <button class="btn btn-gold login-submit" type="submit" id="login-submit" data-i18n="loginSubmit">Dkhol</button>
+          <p id="login-error" class="form-error" role="alert" hidden></p>
+        </form>
+      </section>
+    </div>
+
+    <!-- Dashboard -->
+    <div id="dashboard" hidden>
+      <div class="admin-topbar">
+        <div>
+          <h1 data-i18n="dashTitle">Law7at l'admin</h1>
+          <p class="admin-who"><span data-i18n="dashWho">Mconnecté b:</span> <span id="admin-email" dir="ltr"></span></p>
+        </div>
+        <div class="lang-switch admin-lang-switch dash-lang-switch" role="group" aria-label="Logha / اللغة / Langue">
+        <button type="button" class="lang-btn admin-lang-btn" data-lang="darija" aria-pressed="true">Darija</button>
+        <button type="button" class="lang-btn admin-lang-btn" data-lang="arabe" aria-pressed="false" lang="ar">العربية</button>
+        <button type="button" class="lang-btn admin-lang-btn" data-lang="francais" aria-pressed="false" lang="fr">Français</button>
+      </div>
+        <button class="btn btn-ghost btn-small" type="button" id="logout-button" data-i18n="logout">Khroj</button>
+      </div>
+
+      <p id="dashboard-error" class="form-error" role="alert" hidden></p>
+      <p id="dashboard-ok" class="form-ok" role="status" hidden></p>
+
+      <!-- Statistiques -->
+      <div class="stat-grid" data-i18n-aria="statsAria" aria-label="Statistiques">
+        <div class="stat-card"><span class="stat-num" id="stat-activated">—</span><span class="stat-label" data-i18n="statActivated">Mochtarikin mfa33lin</span></div>
+        <div class="stat-card"><span class="stat-num" id="stat-active">—</span><span class="stat-label" data-i18n="statActive">Keys khaddamin</span></div>
+        <div class="stat-card"><span class="stat-num" id="stat-videos">—</span><span class="stat-label" data-i18n="statVideos">Vidéos manchourin</span></div>
+        <div class="stat-card"><span class="stat-num" id="stat-expiring">—</span><span class="stat-label" data-i18n="statExpiring">Ghadi yssaliw 9rib (7 iyam)</span></div>
+      </div>
+
+      <!-- Tabs -->
+      <div class="admin-tabs" role="tablist" data-i18n-aria="tabsAria" aria-label="Sections dyal law7a">
+        <button type="button" class="admin-tab is-active" role="tab" id="tab-subscribers"
+                aria-selected="true" aria-controls="panel-subscribers" data-tab="subscribers" data-i18n="tabSubscribers">Mochtarikin</button>
+        <button type="button" class="admin-tab" role="tab" id="tab-keys"
+                aria-selected="false" aria-controls="panel-keys" data-tab="keys" data-i18n="tabKeys">Sawb key</button>
+        <button type="button" class="admin-tab" role="tab" id="tab-videos"
+                aria-selected="false" aria-controls="panel-videos" data-tab="videos" data-i18n="tabVideos">Vidéos</button>
+      </div>
+
+      <!-- Panel: subscribers -->
+      <section class="admin-card admin-panel" id="panel-subscribers" role="tabpanel"
+               aria-labelledby="tab-subscribers">
+        <div class="panel-head">
+          <h2 data-i18n="subsTitle">Mochtarikin w keys</h2>
+          <span class="panel-count" id="subscribers-count"></span>
+        </div>
+        <div class="field search-field">
+          <label for="subscriber-search" data-i18n="searchLabel">9elleb b Gmail wla smiya</label>
+          <input id="subscriber-search" type="search" autocomplete="off"
+                 data-i18n-placeholder="searchPh" placeholder="B7al: ahmed@gmail.com wla Ahmed">
+        </div>
+        <div id="subscribers-list" class="subscriber-list"></div>
+        <p id="keys-empty" class="empty-state" hidden data-i18n="keysEmpty">Mazal ma sawbti hta key. Sawb lawel mn onglet "Sawb key".</p>
+        <p id="subscribers-noresult" class="empty-state" hidden data-i18n="subsNoResult">Ma l9ina hta mochtarik b had lkalima.</p>
+      </section>
+
+      <!-- Panel: create key -->
+      <section class="admin-card admin-panel" id="panel-keys" role="tabpanel"
+               aria-labelledby="tab-keys" hidden>
+        <h2 id="new-key-title" data-i18n="newKeyTitle">Sawb key jdid l mochtarik</h2>
+        <p class="hint panel-intro" data-i18n="newKeyIntro">Lkey ghadi ytrbet b Gmail dyal lmochtarik lawel marra ydkhel bih, w ma ghadi ykhdem m3a hta Gmail akhor.</p>
+        <form id="key-form" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="key-label" data-i18n="keyLabel">Smiyat lmochtarik (ikhtiyari)</label>
+              <input id="key-label" type="text" maxlength="120"
+                     data-i18n-placeholder="keyLabelPh" placeholder="B7al: Ahmed mn Casa">
+            </div>
+            <div class="field">
+              <label for="key-duration" data-i18n="keyDuration">Lmodda</label>
+              <select id="key-duration">
+                <option value="30" selected data-i18n="dur30">30 youm (chhar)</option>
+                <option value="90" data-i18n="dur90">90 youm (3 chhor)</option>
+                <option value="365" data-i18n="dur365">365 youm (sana)</option>
+                <option value="custom" data-i18n="durCustom">Modda okhra...</option>
+              </select>
+            </div>
+            <div class="field" id="key-custom-wrap" hidden>
+              <label for="key-custom-days" data-i18n="keyCustomDays">Ch7al mn youm?</label>
+              <input id="key-custom-days" type="number" min="1" max="3650" step="1"
+                     data-i18n-placeholder="keyCustomPh" placeholder="B7al: 14">
+            </div>
+          </div>
+          <button class="btn btn-gold" type="submit" id="key-generate" data-i18n="keyGenerate">Sawb lkey</button>
+          <p id="key-form-error" class="form-error" role="alert" hidden></p>
+        </form>
+
+        <div id="generated-key" class="generated-key" hidden>
+          <p><strong data-i18n="generatedStrong">Had lkey ghadi yban ghir daba, marra wa7da.</strong> <span data-i18n="generatedText"></span></p>
+          <p class="key-value" id="generated-key-value"></p>
+          <button class="btn btn-teal btn-small" type="button" id="copy-key" data-i18n="copyKey">Copi lkey</button>
+          <span id="copy-feedback" class="form-ok" role="status"></span>
+        </div>
+      </section>
+
+      <!-- Panel: videos -->
+      <div class="admin-panel" id="panel-videos" role="tabpanel"
+           aria-labelledby="tab-videos" hidden>
+        <section class="admin-card" aria-labelledby="video-form-title">
+          <h2 id="video-form-title">Zid video jdid</h2>
+          <form id="video-form" novalidate>
+            <input type="hidden" id="video-id">
+            <div class="form-grid">
+              <div class="field">
+                <label for="video-title" data-i18n="videoTitleLabel">3onwan lvideo</label>
+                <input id="video-title" type="text" required maxlength="200"
+                       data-i18n-placeholder="videoTitlePh" placeholder="B7al: 9issat Youssef — ljoz2 lawel">
+              </div>
+              <div class="field">
+                <label for="video-story" data-i18n="videoStoryLabel">L9issa / nnabi</label>
+                <input id="video-story" type="text" maxlength="120"
+                       data-i18n-placeholder="videoStoryPh" placeholder="B7al: Youssef 3lih ssalam">
+              </div>
+            </div>
+            <div class="field">
+              <label for="video-url" data-i18n="videoUrlLabel">Lien lvideo</label>
+              <input id="video-url" type="url" required
+                     data-i18n-placeholder="videoUrlPh" placeholder="https://www.youtube.com/watch?v=... wla Vimeo wla .mp4">
+              <p class="hint" data-i18n="videoUrlHint"></p>
+            </div>
+            <div class="form-grid">
+              <div class="field">
+                <label for="video-order" data-i18n="videoOrderLabel">Tartib (sort order)</label>
+                <input id="video-order" type="number" step="1" value="0">
+                <p class="hint" data-i18n="videoOrderHint">R9am sghir = yban lawel.</p>
+              </div>
+              <div class="field">
+                <label class="checkbox-row" for="video-published">
+                  <input id="video-published" type="checkbox" checked>
+                  <span data-i18n="videoPublished">Manchour (yban l lmochtarikin)</span>
+                </label>
+              </div>
+            </div>
+            <button class="btn btn-gold" type="submit" id="video-submit">Zid lvideo</button>
+            <button class="btn btn-plain" type="button" id="video-cancel" hidden data-i18n="videoCancel">Lghi tta3dil</button>
+            <p id="video-form-error" class="form-error" role="alert" hidden></p>
+          </form>
+        </section>
+
+        <section class="admin-card" aria-labelledby="videos-title">
+          <h2 id="videos-title" data-i18n="videosTitle">Vidéos</h2>
+          <div id="videos-list" class="list-stack"></div>
+          <p id="videos-empty" class="empty-state" hidden data-i18n="videosEmpty">Mazal ma kayninch vidéos. Zid lawel mn lfou9.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="common.js"></script>
+  <script src="lamp.js"></script>
+  <script src="admin-i18n.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
