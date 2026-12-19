@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="ary" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>9isas l'Anbyaa — 9isas w vidéos b darija, l3arabiya w lfrançais</title>
+  <meta name="description" content="9isas l'anbyaa b darija, l3arabiya w lfrançais: 9raya, 3ibar, w vidéos rosom mota7arrika l drari w l3a2ilat.">
+  <meta name="theme-color" content="#08332d">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="logo.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="9isas l'Anbyaa">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="9isas l'Anbyaa — Histoires des prophètes">
+  <meta property="og:description" content="9isas l'anbyaa b darija, العربية w français: 9raya, 3ibar, w vidéos rosom mota7arrika l drari w l3a2ilat. L'ichtirak 30 DH / chhar.">
+  <meta property="og:url" content="https://9isas-anbyaa.brahim-tobika16.workers.dev/">
+  <meta property="og:image" content="https://9isas-anbyaa.brahim-tobika16.workers.dev/logo.png">
+  <link rel="canonical" href="https://9isas-anbyaa.brahim-tobika16.workers.dev/">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#9isas" data-i18n="skipToStories">Mchi l l9isas</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="9isas l'Anbyaa">
+        <img class="brand-logo" src="logo.svg" alt="" aria-hidden="true" width="46" height="46">
+        <span class="brand-text">9isas l'Anbyaa<small data-i18n="brandSub">9isas w vidéos l l3a2ilat</small></span>
+      </a>
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="main-nav" data-i18n-aria="menuLabel" aria-label="Menu">
+        <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Navigation">
+        <a href="#9isas" data-i18n="navStories">L9isas</a>
+        <a href="#video-gratuite" data-i18n="navFree">Vidéo gratuite</a>
+        <a href="#videos" data-i18n="navVideos">Vidéos</a>
+        <a href="#ichtirak" data-i18n="navPricing">L'ichtirak</a>
+        <a href="#about" data-i18n="navAbout">Chkon 7na</a>
+        <a href="#faq" data-i18n="navFaq">As2ila</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Logha / اللغة / Langue">
+        <button type="button" class="lang-btn" data-lang="darija" aria-pressed="true">Darija</button>
+        <button type="button" class="lang-btn" data-lang="arabe" aria-pressed="false" lang="ar">العربية</button>
+        <button type="button" class="lang-btn" data-lang="francais" aria-pressed="false" lang="fr">Français</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-pattern" aria-hidden="true"></div>
+      <div class="wrap hero-inner">
+       <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="eyebrow-star" aria-hidden="true">✦</span><span data-i18n="heroEyebrow">B darija, l3arabiya w lfrançais</span></p>
+        <h1><span data-i18n="heroTitle1">9isas l'anbyaa,</span><br><span class="hero-title-gold" data-i18n="heroTitle2">3ibar l l9alb w l7ayat</span></h1>
+        <p class="hero-text" data-i18n="heroText">
+          A9ra w chouf 9isas l'anbyaa 3lihom ssalam b tartib zmani, b kalimat sahla l drari w lkbar.
+          T3allem mn ssabr, liman w ttawakkoul dyalhom, w chouf lvideos b rosom mota7arrika ramziya.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-gold btn-large" href="#9isas" data-i18n="heroCtaRead">Bda l9raya</a>
+          <a class="btn btn-ghost-light btn-large" href="#video-gratuite" data-i18n="heroCtaFree">Chouf vidéo gratuite</a>
+          <button type="button" class="btn btn-install" id="install-btn" hidden data-i18n="installApp">Installi application</button>
+        </div>
+        <ul class="hero-trust">
+          <li><span aria-hidden="true">✦</span> <span data-i18n="trustQuran">Marja3 mn l9or2an lkarim</span></li>
+          <li><span aria-hidden="true">✦</span> <span data-i18n="trustSymbolic">Wjouh l'anbyaa nour bla malamih</span></li>
+          <li><span aria-hidden="true">✦</span> <span data-i18n="trustFamily">L drari w l3a2ilat</span></li>
+        </ul>
+       </div>
+       <div class="hero-art reveal">
+         <svg viewBox="0 0 520 520" aria-hidden="true" focusable="false">
+           <defs>
+             <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+               <stop offset="0" stop-color="#0b5a48"/><stop offset=".55" stop-color="#083f34"/><stop offset="1" stop-color="#052e27"/>
+             </linearGradient>
+             <radialGradient id="glow" cx=".5" cy=".38" r=".55">
+               <stop offset="0" stop-color="#ffe9a8" stop-opacity=".95"/><stop offset=".45" stop-color="#f3c969" stop-opacity=".45"/><stop offset="1" stop-color="#f3c969" stop-opacity="0"/>
+             </radialGradient>
+             <linearGradient id="page" x1="0" y1="0" x2="1" y2="0">
+               <stop offset="0" stop-color="#fdf6e0"/><stop offset=".5" stop-color="#f7ead0"/><stop offset="1" stop-color="#fdf6e0"/>
+             </linearGradient>
+           </defs>
+           <path d="M70 500 V240 C70 130 160 60 260 24 C360 60 450 130 450 240 V500 Z" fill="url(#sky)" stroke="#c9a24b" stroke-width="5"/>
+           <path d="M92 500 V248 C92 148 170 84 260 50 C350 84 428 148 428 248 V500" fill="none" stroke="#c9a24b" stroke-opacity=".45" stroke-width="2.5"/>
+           <circle cx="260" cy="215" r="165" fill="url(#glow)"/>
+           <g fill="#ffe9a8">
+             <path d="M260 92 l9 26 26 9 -26 9 -9 26 -9 -26 -26 -9 26 -9z"/>
+             <circle cx="150" cy="150" r="4"/><circle cx="378" cy="140" r="5"/><circle cx="120" cy="235" r="3.5"/>
+             <circle cx="402" cy="232" r="3.5"/><circle cx="190" cy="105" r="3"/><circle cx="335" cy="100" r="3"/>
+             <path d="M150 196 l4 11 11 4 -11 4 -4 11 -4 -11 -11 -4 11 -4z"/>
+             <path d="M372 192 l4 11 11 4 -11 4 -4 11 -4 -11 -11 -4 11 -4z"/>
+           </g>
+           <g stroke="#f3c969" stroke-opacity=".55" stroke-width="3" stroke-linecap="round">
+             <path d="M260 185 V300"/><path d="M205 200 L232 302"/><path d="M315 200 L288 302"/>
+             <path d="M160 232 L215 308"/><path d="M360 232 L305 308"/>
+           </g>
+           <path d="M92 430 C160 385 215 398 260 425 C305 398 360 385 428 430 V500 H92Z" fill="#0a4a3c"/>
+           <path d="M92 462 C175 425 225 438 260 458 C295 438 345 425 428 462 V500 H92Z" fill="#06392f"/>
+           <g>
+             <path d="M260 352 C215 322 160 315 118 330 V442 C160 427 215 434 260 462 Z" fill="url(#page)" stroke="#c9a24b" stroke-width="4" stroke-linejoin="round"/>
+             <path d="M260 352 C305 322 360 315 402 330 V442 C360 427 305 434 260 462 Z" fill="url(#page)" stroke="#c9a24b" stroke-width="4" stroke-linejoin="round"/>
+             <path d="M260 352 V462" stroke="#c9a24b" stroke-width="3"/>
+             <g stroke="#9db8a9" stroke-width="5" stroke-linecap="round">
+               <path d="M140 355 C175 345 210 348 238 362"/><path d="M140 382 C175 372 210 375 238 389"/><path d="M140 409 C175 399 210 402 238 416"/>
+               <path d="M282 362 C310 348 345 345 380 355"/><path d="M282 389 C310 375 345 372 380 382"/><path d="M282 416 C310 402 345 399 380 409"/>
+             </g>
+           </g>
+           <g fill="#7fc8a9">
+             <path d="M128 500 c-6-34 4-58 24-74 c2 30-6 55-24 74z"/><path d="M392 500 c6-34-4-58-24-74 c-2 30 6 55 24 74z"/>
+           </g>
+         </svg>
+         <picture class="hero-mascot"><source srcset="mascot.webp" type="image/webp"><img src="mascot.png" width="254" height="720" data-i18n-alt="mascotAlt" alt="Wlid sghir b jellaba khadra w dahabiya haz ktab, howa chakhsiya dyal site"></picture>
+       </div>
+      </div>
+      <div class="wrap">
+        <dl class="stats-bar reveal">
+          <div><dt>10</dt><dd data-i18n="statStories">9isas mn l9or2an</dd></div>
+          <div><dt>3</dt><dd data-i18n="statLangs">Loghat: darija, 3arabiya, français</dd></div>
+          <div><dt>30 DH</dt><dd data-i18n="statPrice">L'ichtirak f chhar</dd></div>
+          <div><dt>1</dt><dd data-i18n="statFree">Vidéo gratuite l ttajriba</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <div id="setup-notice" class="wrap" hidden>
+      <div class="notice notice-setup" role="alert">
+        <strong data-i18n="setupTitle">Site mazal ma wajedch kamel.</strong>
+        <p data-i18n="setupText">Khass moul site ykammel l'installation f config.js w Supabase.</p>
+      </div>
+    </div>
+
+    <section id="featured" class="section wrap" aria-labelledby="featured-title">
+      <div class="section-head reveal">
+        <p class="section-eyebrow" data-i18n="featuredEyebrow">Bda mn hna</p>
+        <h2 id="featured-title" data-i18n="featuredTitle">9isas mokhtara</h2>
+        <p data-i18n="featuredText">Tlata dyal l9isas bach tbda rihla dyalek m3a l'anbyaa 3lihom ssalam.</p>
+      </div>
+      <div id="featured-grid" class="stories-grid featured-grid"></div>
+    </section>
+
+    <section id="video-gratuite" class="section section-alt" aria-labelledby="free-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="section-eyebrow" data-i18n="freeEyebrow">Bla ichtirak</p>
+          <h2 id="free-title" data-i18n="freeTitle">Vidéo gratuite</h2>
+          <p data-i18n="freeText">Jarreb style dyal vidéos dyalna b vidéo wa7da gratuite, 9bel ma tchtarek.</p>
+        </div>
+        <div id="free-video-box" class="free-video-box reveal"></div>
+      </div>
+    </section>
+
+    <section id="9isas" class="section wrap" aria-labelledby="9isas-title">
+      <div class="section-head reveal">
+        <p class="section-eyebrow" data-i18n="storiesEyebrow">Maktaba l9isas</p>
+        <h2 id="9isas-title" data-i18n="storiesTitle">L9isas</h2>
+        <p data-i18n="storiesText">10 dyal l9isas mrtbin mn Adam 3lih ssalam htal Mohamed salla Allah 3lih w sallam.</p>
+        <div class="search-row">
+          <label for="stories-search" data-i18n="searchLabel">9elleb 3la 9issa</label>
+          <input id="stories-search" type="search" autocomplete="off" data-i18n-placeholder="searchPlaceholder" placeholder="Kteb smiya b7al: Youssef, ssabr...">
+        </div>
+        <div class="filter-row" id="stories-filters" role="group" data-i18n-aria="filterLabel" aria-label="Filtre"></div>
+      </div>
+      <div id="stories-grid" class="stories-grid"></div>
+      <p id="stories-empty" class="notice" hidden data-i18n="storiesEmpty">Ma l9ina hta 9issa b had lkalima.</p>
+    </section>
+
+    <section id="videos" class="section section-videos" aria-labelledby="videos-title">
+      <div class="wrap">
+        <div class="section-head section-head-light reveal">
+          <p class="section-eyebrow" data-i18n="videosEyebrow">Rosom mota7arrika</p>
+          <h2 id="videos-title" data-i18n="videosTitle">Vidéos dyal l9isas</h2>
+          <p data-i18n="videosText">Had section khassa ghir b lmochtarikin. Dkhol Gmail dyalek w lkey li siftna lik bach t7ell lvideos.</p>
+        </div>
+
+        <div id="videos-locked">
+          <div class="lock-card reveal">
+            <div class="lock-arch" aria-hidden="true">
+              <svg viewBox="0 0 320 92" focusable="false">
+                <path d="M28 92 V58 C28 30 82 14 160 4 C238 14 292 30 292 58 V92" fill="none" stroke="rgba(224,188,106,.75)" stroke-width="2.5"/>
+                <path d="M48 92 V62 C48 40 96 27 160 18 C224 27 272 40 272 62 V92" fill="none" stroke="rgba(224,188,106,.35)" stroke-width="1.6"/>
+                <g fill="#e0bc6a">
+                  <path d="M160 26 l3.5 9 9 3.5 -9 3.5 -3.5 9 -3.5 -9 -9 -3.5 9 -3.5z"/>
+                  <circle cx="86" cy="44" r="3"/><circle cx="234" cy="44" r="3"/>
+                  <circle cx="58" cy="66" r="2.4"/><circle cx="262" cy="66" r="2.4"/>
+                </g>
+              </svg>
+            </div>
+            <button class="vault-sound" type="button" id="vault-sound" aria-pressed="true"
+                    data-i18n-aria="soundToggle" aria-label="Sawt lkhazna">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M3 9v6h4l5 5V4L7 9H3zm13.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>
+            </button>
+            <h3 data-i18n="lockTitle">Vidéos msdoudin</h3>
+            <p data-i18n="lockText">Dkhol Gmail dyalek w lkey. Lawel marra, lkey ghadi ytrbet b Gmail dyalek w yb9a khass bik ghir nta.</p>
+            <form id="key-form" novalidate>
+              <div class="email-field">
+                <label for="subscriber-email" data-i18n="emailLabel">Gmail dyalek</label>
+                <input id="subscriber-email" name="email" type="email" dir="ltr"
+                       autocomplete="email" autocapitalize="none" spellcheck="false"
+                       data-i18n-placeholder="emailPlaceholder" placeholder="smiytek@gmail.com">
+                <p class="key-hint" data-i18n="emailHint">Lawel marra, lkey ghadi ytrbet b had lGmail. Sta3mel dima nafs lGmail.</p>
+              </div>
+            <div class="vault" id="vault" aria-hidden="true">
+              <svg viewBox="0 0 300 300" focusable="false">
+                <defs>
+                  <radialGradient id="vaultMetal" cx="38%" cy="32%" r="80%">
+                    <stop offset="0%" stop-color="#356355"/><stop offset="45%" stop-color="#173c33"/>
+                    <stop offset="78%" stop-color="#0c2822"/><stop offset="100%" stop-color="#071b17"/>
+                  </radialGradient>
+                  <radialGradient id="vaultDoor" cx="40%" cy="34%" r="82%">
+                    <stop offset="0%" stop-color="#2c574b"/><stop offset="52%" stop-color="#14382f"/>
+                    <stop offset="100%" stop-color="#0a241e"/>
+                  </radialGradient>
+                  <radialGradient id="vaultGlow" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="rgba(255,233,168,.95)"/>
+                    <stop offset="55%" stop-color="rgba(224,188,106,.45)"/>
+                    <stop offset="100%" stop-color="rgba(224,188,106,0)"/>
+                  </radialGradient>
+                  <linearGradient id="vaultGold" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#f2dfb3"/><stop offset="55%" stop-color="#e0bc6a"/>
+                    <stop offset="100%" stop-color="#b98f3e"/>
+                  </linearGradient>
+                </defs>
+                <circle class="vault-burst" cx="150" cy="150" r="118" fill="url(#vaultGlow)"/>
+                <circle cx="150" cy="150" r="143" fill="url(#vaultMetal)"/>
+                <circle class="vault-ring" cx="150" cy="150" r="143" fill="none" stroke="rgba(224,188,106,.55)" stroke-width="2.5"/>
+                <circle cx="150" cy="150" r="131" fill="none" stroke="rgba(255,243,214,.14)" stroke-width="1.4"/>
+                <g id="vault-bolts"></g>
+                <g id="vault-ticks"></g>
+                <circle class="vault-progress" id="vault-progress" cx="150" cy="150" r="124" fill="none"
+                        stroke="url(#vaultGold)" stroke-width="4" stroke-linecap="round"
+                        stroke-dasharray="779" stroke-dashoffset="779" transform="rotate(-90 150 150)"/>
+                <g class="vault-door" id="vault-door">
+                  <circle cx="150" cy="150" r="112" fill="url(#vaultDoor)"/>
+                  <circle cx="150" cy="150" r="112" fill="none" stroke="rgba(224,188,106,.4)" stroke-width="2"/>
+                  <circle cx="150" cy="150" r="96" fill="none" stroke="rgba(255,243,214,.12)" stroke-width="1.4"/>
+                  <g id="vault-numbers"></g>
+                  <g id="vault-dial"><g class="dial-spin" id="dial-spin"></g></g>
+                  <circle class="vault-hub-glow" cx="150" cy="150" r="46" fill="url(#vaultGlow)"/>
+                  <circle cx="150" cy="150" r="31" fill="#0d2f27" stroke="url(#vaultGold)" stroke-width="2.4"/>
+                  <g class="vault-lock-icon" transform="translate(132 131) scale(1.5)">
+                    <path fill="url(#vaultGold)" d="M12 2a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-1V7a5 5 0 0 0-5-5zm-3 8V7a3 3 0 1 1 6 0v3H9zm3 4a2 2 0 0 1 1 3.73V19a1 1 0 1 1-2 0v-1.27A2 2 0 0 1 12 14z"/>
+                  </g>
+                </g>
+              </svg>
+            </div>
+              <label id="key-label" for="key-group-0" data-i18n="keyLabel">Lkey dyal l'ichtirak</label>
+              <div class="key-groups" dir="ltr" role="group" aria-labelledby="key-label">
+                <input class="key-group" id="key-group-0" type="text" maxlength="4" placeholder="XXXX"
+                       autocomplete="off" autocapitalize="characters" spellcheck="false"
+                       data-i18n-aria="keyPart1" aria-label="Ljoz2 1 mn lkey">
+                <span class="key-sep" aria-hidden="true">–</span>
+                <input class="key-group" id="key-group-1" type="text" maxlength="4" placeholder="XXXX"
+                       autocomplete="off" autocapitalize="characters" spellcheck="false"
+                       data-i18n-aria="keyPart2" aria-label="Ljoz2 2 mn lkey">
+                <span class="key-sep" aria-hidden="true">–</span>
+                <input class="key-group" id="key-group-2" type="text" maxlength="4" placeholder="XXXX"
+                       autocomplete="off" autocapitalize="characters" spellcheck="false"
+                       data-i18n-aria="keyPart3" aria-label="Ljoz2 3 mn lkey">
+                <span class="key-sep" aria-hidden="true">–</span>
+                <input class="key-group" id="key-group-3" type="text" maxlength="4" placeholder="XXXX"
+                       autocomplete="off" autocapitalize="characters" spellcheck="false"
+                       data-i18n-aria="keyPart4" aria-label="Ljoz2 4 mn lkey">
+              </div>
+              <input id="key-input" name="key" type="hidden">
+              <p class="key-hint" data-i18n="keyHint">T9der tcoller lkey kamel, ghadi yt9assam bo7do.</p>
+              <button class="btn btn-gold key-submit" type="submit" id="key-submit" data-i18n="keySubmit">7ell lvideos</button>
+              <p id="key-error" class="form-error" role="alert" hidden></p>
+            </form>
+            <p class="lock-contact">
+              <span data-i18n="lockNoKey">Ma 3ndekch key?</span>
+              <a id="contact-link-lock" href="#ichtirak" data-contact-label="contactSubscribe">Raselna bach tchtarek</a>
+            </p>
+            <ul class="lock-perks">
+              <li><span aria-hidden="true">✦</span> <span data-i18n="lockPerk1">10 vidéos b rosom mota7arrika</span></li>
+              <li><span aria-hidden="true">✦</span> <span data-i18n="lockPerk2">Wjouh l'anbyaa nour bla malamih</span></li>
+              <li><span aria-hidden="true">✦</span> <span data-i18n="lockPerk3">Katkhdem f téléphone w l'ordinateur</span></li>
+            </ul>
+          </div>
+          <h3 class="locked-preview-title" data-i18n="lockedPreviewTitle">Ach ghadi tchouf b l'ichtirak?</h3>
+          <div id="locked-preview-grid" class="locked-preview-grid"></div>
+        </div>
+
+        <div id="videos-unlocked" hidden>
+          <div class="unlocked-bar">
+            <p id="unlocked-info" class="unlocked-info"></p>
+            <button class="btn btn-ghost-light btn-small" type="button" id="lock-button" data-i18n="lockButton">Sedd lvideos (khroj)</button>
+          </div>
+          <div id="videos-grid" class="videos-grid"></div>
+          <div id="videos-empty" class="notice" hidden>
+            <strong data-i18n="videosEmptyTitle">Mazal ma kayninch vidéos manchourin.</strong>
+            <p data-i18n="videosEmptyText">Lkey dyalek sa7i7, walakin mazal ma tzadou vidéos.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="ichtirak" class="section wrap" aria-labelledby="ichtirak-title">
+      <div class="section-head reveal">
+        <p class="section-eyebrow" data-i18n="pricingEyebrow">Taman wa7ed, bla mofaja2at</p>
+        <h2 id="ichtirak-title" data-i18n="pricingTitle">L'ichtirak</h2>
+        <p data-i18n="pricingText">Chtarek w chouf vidéos l9isas kamlin b rosom mota7arrika, l drari w l3a2ilat.</p>
+      </div>
+      <div class="subscribe-card reveal">
+        <div class="pricing-grid">
+          <div class="price-box">
+            <p class="price"><span data-i18n="priceAmount">30 DH</span> <small data-i18n="pricePer">/ chhar</small></p>
+            <h3 data-i18n="includedTitle">Ach dakhel f l'ichtirak?</h3>
+            <ul class="included-list">
+              <li data-i18n="inc1">Vidéos l9isas b rosom anime, wjouh l'anbyaa nour bla malamih</li>
+              <li data-i18n="inc2">9isas jdad kaytzadou m3a lwa9t</li>
+              <li data-i18n="inc3">Tchouf mn téléphone, tablette wla ordinateur</li>
+              <li data-i18n="inc4">L9isas maktoubin b darija, l3arabiya w lfrançais, b lmarja3 mn l9or2an</li>
+            </ul>
+          </div>
+          <div class="pay-box">
+            <h3 data-i18n="payTitle">Toro9 lkhlas</h3>
+            <ul class="pay-chips">
+              <li>Virement bancaire</li>
+              <li>CashPlus</li>
+              <li>Wafacash</li>
+              <li>PayPal</li>
+            </ul>
+            <p data-i18n="payText">Lkhlas kaykoun b tari9a yadawiya: raselna, w ghadi nsiftou lik tafasil lkhlas b tari9a amina.</p>
+            <div class="pricing-actions">
+              <a id="contact-link-main" class="btn btn-gold btn-large" href="#" rel="noopener" data-contact-label="ctaWhatsapp">Chtarek b WhatsApp</a>
+              <a class="btn btn-ghost btn-large" href="mailto:brahim.tobika16@gmail.com" data-i18n="ctaEmail">Raselna b email</a>
+            </div>
+            <p id="contact-placeholder-note" class="small-note" hidden>
+              (L moul site: baddel CONTACT_LINK f config.js b lien dyalek, b7al WhatsApp.)
+            </p>
+          </div>
+        </div>
+        <ol class="steps">
+          <li><span class="step-num" aria-hidden="true">1</span><div><strong data-i18n="step1Title">Raselna</strong> <span data-i18n="step1Text">f WhatsApp wla email, w gol lina bghiti tchtarek.</span></div></li>
+          <li><span class="step-num" aria-hidden="true">2</span><div><strong data-i18n="step2Title">Khallas</strong> <span data-i18n="step2Text">b tari9a li tnasbek mn toro9 lkhlas lte7t.</span></div></li>
+          <li><span class="step-num" aria-hidden="true">3</span><div><strong data-i18n="step3Title">Wassel b key</strong> <span data-i18n="step3Text">khass bik, dkhlou f section vidéos w ghadi yt7ellou lik.</span></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="about" class="section section-alt" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="section-eyebrow" data-i18n="aboutEyebrow">Lprojet</p>
+          <h2 id="about-title" data-i18n="aboutTitle">Chkon 7na?</h2>
+          <p data-i18n="aboutText1">9isas l'Anbyaa howa projet kay9arreb 9isas l'anbyaa l drari w l3a2ilat.</p>
+          <p data-i18n="aboutText2">Kol 9issa 3ndha lmarja3 dyalha mn l9or2an lkarim.</p>
+        </div>
+        <div class="about-mascot" aria-hidden="true"><picture><source srcset="mascot.webp" type="image/webp"><img src="mascot.png" width="254" height="720" alt="" loading="lazy"></picture></div>
+        <div class="about-grid">
+          <article class="about-card reveal"><div class="about-icon" aria-hidden="true">✦</div><h3 data-i18n="aboutCard1Title">Wafiya l l9or2an</h3><p data-i18n="aboutCard1Text">L9isas mbniya 3la l9or2an, b laya w lmarja3 dyal kol 9issa.</p></article>
+          <article class="about-card reveal"><div class="about-icon" aria-hidden="true">❋</div><h3 data-i18n="aboutCard2Title">L drari w l3a2ilat</h3><p data-i18n="aboutCard2Text">Kalimat sahla w 3ibar wadi7a, tnfa3 sghar w lkbar.</p></article>
+          <article class="about-card reveal"><div class="about-icon" aria-hidden="true">☾</div><h3 data-i18n="aboutCard3Title">Rosom ramziya</h3><p data-i18n="aboutCard3Text">Rosom anime b machahid mfassla, wjouh l'anbyaa nour bla malamih.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section wrap" aria-labelledby="faq-title">
+      <div class="section-head reveal">
+        <p class="section-eyebrow" data-i18n="faqEyebrow">9bel ma tchtarek</p>
+        <h2 id="faq-title" data-i18n="faqTitle">As2ila kayt3awdo</h2>
+      </div>
+      <div class="faq-list reveal">
+        <details><summary data-i18n="faq1Q">Kifach nchtarek?</summary><p data-i18n="faq1A"></p></details>
+        <details><summary data-i18n="faq2Q">Kifach kaykhdem lkey?</summary><p data-i18n="faq2A"></p></details>
+        <details><summary data-i18n="faq3Q">Wach n9der ncharek lkey?</summary><p data-i18n="faq3A"></p></details>
+        <details><summary data-i18n="faq4Q">Achno kayw9a3 mli kayssali l'ichtirak?</summary><p data-i18n="faq4A"></p></details>
+        <details><summary data-i18n="faq5Q">Achno homa toro9 lkhlas?</summary><p data-i18n="faq5A"></p></details>
+        <details><summary data-i18n="faq6Q">Kifach nتواصل m3akom?</summary><p data-i18n="faq6A"></p></details>
+      </div>
+    </section>
+
+    <section id="terms" class="section wrap" aria-labelledby="terms-title">
+      <div class="terms-grid">
+        <article class="terms-card reveal">
+          <h2 id="terms-title" data-i18n="termsTitle">Chorout l'ichtirak</h2>
+          <ul>
+            <li data-i18n="term1"></li>
+            <li data-i18n="term2"></li>
+            <li data-i18n="term3"></li>
+            <li data-i18n="term4"></li>
+          </ul>
+        </article>
+        <article class="terms-card reveal">
+          <h2 data-i18n="privacyTitle">Lkhososiya</h2>
+          <ul>
+            <li data-i18n="priv1"></li>
+            <li data-i18n="priv2"></li>
+            <li data-i18n="priv3"></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <img src="logo.svg" alt="" width="56" height="56">
+        <div>
+          <p class="footer-name">9isas l'Anbyaa</p>
+          <p data-i18n="footerText">9isas l'anbyaa b darija, l3arabiya w lfrançais, b lmarja3 mn l9or2an lkarim.</p>
+        </div>
+      </div>
+      <nav class="footer-col" data-i18n-aria="footerNavLabel" aria-label="Footer">
+        <h3 data-i18n="footerExplore">Ktachef</h3>
+        <a href="#9isas" data-i18n="navStories">L9isas</a>
+        <a href="#video-gratuite" data-i18n="navFree">Vidéo gratuite</a>
+        <a href="#videos" data-i18n="navVideos">Vidéos</a>
+        <a href="#ichtirak" data-i18n="navPricing">L'ichtirak</a>
+      </nav>
+      <div class="footer-col">
+        <h3 data-i18n="footerContact">Contact</h3>
+        <a href="mailto:brahim.tobika16@gmail.com">brahim.tobika16@gmail.com</a>
+        <a href="#faq" data-i18n="navFaq">As2ila</a>
+        <a href="#terms" data-i18n="termsTitle">Chorout l'ichtirak</a>
+        <a href="admin.html" data-i18n="footerAdmin">Law7at l'admin</a>
+      </div>
+      <div class="footer-col">
+        <h3 data-i18n="footerLang">Logha</h3>
+        <p class="footer-langs">
+          <button type="button" class="footer-lang" data-lang="darija">Darija</button>
+          <button type="button" class="footer-lang" data-lang="arabe" lang="ar">العربية</button>
+          <button type="button" class="footer-lang" data-lang="francais" lang="fr">Français</button>
+        </p>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p class="footer-rights" data-i18n="rights">© 2026 9isas l'Anbyaa.</p>
+    </div>
+  </footer>
+
+  <dialog id="story-reader" class="story-reader" aria-labelledby="reader-title">
+    <div class="reader-art" id="reader-art"></div>
+    <div class="reader-body">
+      <div class="reader-toolbar">
+        <span class="story-number" id="reader-number"></span>
+        <div class="reader-tools">
+          <button type="button" class="reader-tool" id="reader-font-minus" data-i18n-aria="fontSmaller" aria-label="A-">A−</button>
+          <button type="button" class="reader-tool" id="reader-font-plus" data-i18n-aria="fontBigger" aria-label="A+">A+</button>
+          <button type="button" class="reader-tool reader-close" id="reader-close" data-i18n-aria="readerClose" aria-label="Close">✕</button>
+        </div>
+      </div>
+      <h2 id="reader-title"></h2>
+      <p class="story-verse" id="reader-verse"></p>
+      <div class="reader-text" id="reader-text">
+        <p id="reader-summary"></p>
+        <p class="story-lesson"><strong data-i18n="lessonLabel">L3ibra: </strong><span id="reader-lesson"></span></p>
+        <p class="story-reflection"><strong data-i18n="reflectionLabel">Sou2al: </strong><span id="reader-reflection"></span></p>
+        <p class="story-ref" id="reader-ref"></p>
+      </div>
+      <div class="reader-nav">
+        <button type="button" class="btn btn-ghost" id="reader-prev" data-i18n="readerPrev">L9issa li 9bel</button>
+        <button type="button" class="btn btn-gold" id="reader-next" data-i18n="readerNext">L9issa li jaya</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="config.js"></script>
+  <script src="common.js"></script>
+  <script src="i18n.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
