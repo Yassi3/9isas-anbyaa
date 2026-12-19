@@ -14,7 +14,7 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-          cache:         run: bash gradlew assembleDebug --stacktrace
+          cache: gradle
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
@@ -27,7 +27,7 @@ jobs:
       - working-directory: app
         run: npx cap sync android
       - working-directory: app/android
-        run: ./gradlew assembleDebug --stacktrace
+        run: bash gradlew assembleDebug --stacktrace
       - uses: actions/upload-artifact@v4
         with:
           name: 9isas-anbyaa-apk
